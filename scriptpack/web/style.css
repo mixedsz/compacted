@@ -1,0 +1,19 @@
+#container {
+    position: fixed;
+    top: 20px;         /* move down slightly */
+    right: 20px;       /* spacing from edge */
+    opacity: 1;
+    height: 130px;     /* increase height */
+    width: 260px;      /* increase width */
+    visibility: visible;
+
+    background-size: contain;   /* makes sure it scales correctly */
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#container img {
+    width: 90%;   /* fill container */
+    height: 90%;  /* fill container */
+    object-fit: contain;
+}
